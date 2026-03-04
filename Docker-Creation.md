@@ -1,6 +1,6 @@
 # Docker Creation + Deployment Document (PDF):
 
-[text](url)
+[Docker Creation & EC2 Deployment Screenshots](Group6 - Project 1 (Documentation).pdf)
 
 ## Summary:
 
