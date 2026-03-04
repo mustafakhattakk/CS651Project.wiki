@@ -1,0 +1,21 @@
+# Docker Creation + Deployment Document (PDF):
+
+[text](url)
+
+## Summary:
+
+Built a Docker image using nginx:alpine serving the static site from /usr/share/nginx/html.
+
+Built and pushed to Docker Hub: mustafakhattak/visionforge-site:latest
+
+Deployed to AWS EC2 by pulling the image and running it on port 80.
+
+Verified live site at the EC2 public IPv4 URL.
+
+## AWS Evidence Included:
+
+EC2 console screenshot (instance running + public IPv4)
+
+Terminal screenshots (docker pull/run + docker ps)
+
+Browser screenshot showing live URL loading on EC2
