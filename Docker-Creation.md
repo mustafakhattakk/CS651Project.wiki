@@ -1,6 +1,5 @@
 # Docker Creation + Deployment Document (PDF):
-[Docker Creation & EC2 Deployment Screenshots](https://github.com/mustafakhattak/CS651Project1/blob/main/Group6%20-%20Project%201%20(Documentation).pdf)
-/Group6 - Project 1 (Documentation).pdf)
+[Open Docker Creation & EC2 Deployment PDF](https://github.com/mustafakhattak/CS651Project1/raw/main/Group6%20-%20Project%201%20(Documentation).pdf)
 
 ## Summary:
 
