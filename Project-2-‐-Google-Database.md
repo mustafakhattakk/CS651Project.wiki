@@ -1,5 +1,3 @@
-# Project 2 – Google Database
-
 ## Overview
 
 VisionForge AI uses **Google Cloud Datastore (Firestore in Datastore Mode)** as its primary database for storing user data, sessions, and interaction logs.
