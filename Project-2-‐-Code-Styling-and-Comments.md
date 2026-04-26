@@ -101,17 +101,12 @@ The structure makes it easy for another developer to understand and extend the p
 
 ---
 
-## Screenshots (to add)
-
-Add the following screenshots:
+## Screenshots
 
 1. `server.js` showing API routes (auth, analyze, logs)  
 2. `dashboard.html` showing UI + JavaScript integration  
 3. `signin.html` showing authentication form logic  
-4. `logs.html` showing React-based rendering  
-
-(Optional)
-5. Example of comments in code explaining functionality  
+4. `logs.html` showing React-based rendering
 
 ---
 
