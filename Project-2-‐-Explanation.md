@@ -1,5 +1,3 @@
-# Project 2 – Explanation
-
 ## Overview
 VisionForge AI is a full-stack web application that combines frontend user interaction, backend processing, cloud deployment, and AI integration to provide accessibility-focused image analysis.
 
