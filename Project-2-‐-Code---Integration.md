@@ -140,7 +140,7 @@ The application is deployed using Google App Engine.
 
 
 ### Live application:
-[Live application](https://friendly-eats-mustafa-492919.uc.r.appspot.com/index.html)
+[Live application](https://friendly-eats-mustafa-492919.uc.r.appspot.com/index.html) - 
 https://friendly-eats-mustafa-492919.uc.r.appspot.com/index.html
 
 ---
