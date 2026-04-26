@@ -180,7 +180,8 @@ These commits demonstrate a structured development approach and continuous impro
 <img width="1440" height="816" alt="Screenshot 2026-04-26 at 1 40 46 PM" src="https://github.com/user-attachments/assets/d6d162ea-cfaa-4f42-8f64-2a8ae2f8b6d0" />
 <img width="1440" height="820" alt="Screenshot 2026-04-26 at 1 40 56 PM" src="https://github.com/user-attachments/assets/a98992f2-236e-4f58-8d19-2f4356ce826f" />
 <img width="1440" height="900" alt="Screenshot 2026-04-26 at 1 40 17 PM" src="https://github.com/user-attachments/assets/4eb60e11-d746-434c-8e1b-9035a35f1605" />
-<img width="1440" height="820" alt="Screenshot 2026-04-26 at 1 40 56 PM" src="https://github.com/user-attachments/assets/5213352a-3af8-4749-89c2-87087f041f94" />
+<img width="1440" height="900" alt="Screenshot 2026-04-26 at 1 40 23 PM" src="https://github.com/user-attachments/assets/7caf4a42-8121-46f9-8aaf-47a40a97b084" />
+
 
 
 ## Key Challenges and Solutions
