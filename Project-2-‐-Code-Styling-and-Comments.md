@@ -1,5 +1,3 @@
-# Project 2 – Code Styling and Comments
-
 ## Overview
 
 This project follows a clear and organized coding structure to ensure readability, maintainability, and ease of understanding. Both frontend and backend components are written in a consistent style with meaningful naming and logical separation of functionality.
