@@ -1,0 +1,166 @@
+# Project 2 – Explanation
+
+## Overview
+VisionForge AI is a full-stack web application that combines frontend user interaction, backend processing, cloud deployment, and AI integration to provide accessibility-focused image analysis.
+
+The system allows users to upload images, ask questions, and receive structured, spoken descriptions that help in real-world navigation scenarios.
+
+---
+
+## System Architecture
+
+The application is built using a client-server architecture:
+
+- **Frontend:** HTML, CSS, Bootstrap, JavaScript (React used in key pages)
+- **Backend:** Node.js with Express
+- **AI Integration:** Google Gemini API
+- **Database:** Google Datastore (Firestore in Datastore Mode)
+- **Deployment:** Google App Engine
+
+---
+
+## Frontend Implementation
+
+The frontend consists of multiple pages:
+
+- `index.html` – Landing page  
+- `about.html` – Project description  
+- `contact.html` – Contact information  
+- `signin.html` – User authentication (sign up / login)  
+- `dashboard.html` – Main assistant interface  
+- `logs.html` – User interaction history  
+
+### Key Features
+
+- Mobile-friendly design  
+- Direct camera capture using file input (`capture="environment"`)  
+- Voice input using browser speech recognition  
+- Text-to-speech playback for AI responses  
+- Consistent UI and navigation across all pages  
+
+---
+
+## Backend Implementation
+
+The backend is built using Express.js and handles all core functionality.
+
+### Main Routes
+
+- `/api/auth/register` – Create new user  
+- `/api/auth/login` – User login  
+- `/api/auth/logout` – End session  
+- `/api/auth/me` – Check current user  
+- `/api/analyze` – Process image + question  
+- `/api/logs` – Retrieve saved interaction logs  
+- `/api/health` – System health check  
+
+### Image Handling
+
+- Uses `multer` to handle image uploads  
+- Converts image to base64 format  
+- Sends image + user query to Gemini API  
+
+---
+
+## AI Integration (Gemini)
+
+The system uses Google Gemini to analyze images and generate accessibility-focused responses.
+
+### Prompt Design
+
+Instead of basic captioning, the prompt is structured to produce:
+
+- Safety summaries  
+- Object and environment awareness  
+- Navigation guidance  
+- Caution or hazard alerts  
+
+This ensures the output is useful for visually impaired users.
+
+---
+
+## Database (Google Datastore)
+
+The application uses Datastore mode for storing data.
+
+### Main Entities
+
+- **VisionForgeUser** – stores user accounts  
+- **VisionForgeSession** – stores login sessions  
+- **VisionForgeAnalysisLog** – stores user interactions  
+
+### Stored Data Includes
+
+- User login / name  
+- Image query  
+- AI-generated description  
+- Tags  
+- Timestamp  
+
+---
+
+## Authentication System
+
+- Users can create accounts and log in  
+- Session tokens are stored in local storage  
+- Backend validates sessions for protected routes  
+- Logs are tied to individual users  
+
+---
+
+## Logging System
+
+Each interaction is automatically saved after analysis.
+
+Users can:
+- View previous logs  
+- Filter and search logs  
+- Replay audio responses  
+
+This creates a persistent history of interactions.
+
+---
+
+## Deployment
+
+The application is deployed using Google App Engine.
+
+### Deployment Details
+
+- Runtime: Node.js  
+- Backend hosted on App Engine  
+- Static frontend served via Express  
+- Environment variables used for API keys  
+
+The application is accessible online and fully functional.
+
+---
+
+## Key Challenges and Solutions
+
+### 1. Gemini API Errors
+- Issue: Model errors and API key restrictions  
+- Solution: Updated model version and regenerated API keys  
+
+### 2. Deployment Issues
+- Issue: Backend working locally but failing on cloud  
+- Solution: Proper configuration in `app.yaml` and environment variables  
+
+### 3. Authentication Integration
+- Issue: Connecting frontend login with backend sessions  
+- Solution: Implemented session tokens and validation routes  
+
+---
+
+## Conclusion
+
+VisionForge AI successfully integrates modern web development with AI capabilities to create a practical accessibility tool.
+
+The system is fully deployed, functional, and demonstrates:
+
+- End-to-end full-stack development  
+- Real-world AI application  
+- Cloud deployment and database integration  
+- User authentication and persistent logging  
+
+This project goes beyond a simple demo and focuses on usability and real-world impact.
