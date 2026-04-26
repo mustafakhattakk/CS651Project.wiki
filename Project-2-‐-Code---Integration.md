@@ -185,7 +185,7 @@ Frontend displays clear messages such as:
 4. Code screenshot showing API route (`/api/analyze`)
 <img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 29 23 PM" src="https://github.com/user-attachments/assets/f3eb8c19-99f4-4748-8fcf-951dcc9eb782" />
 
-5. Authentication flow (sign-in page or code)  
+5. Authentication flow (sign-in page)  
 <img width="1440" height="818" alt="Screenshot 2026-04-26 at 1 14 48 PM" src="https://github.com/user-attachments/assets/63a1da2c-ec41-408e-88c7-b322f7814082" />
 ---
 
