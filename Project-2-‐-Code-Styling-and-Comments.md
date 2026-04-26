@@ -107,7 +107,10 @@ The structure makes it easy for another developer to understand and extend the p
 <img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 29 23 PM" src="https://github.com/user-attachments/assets/3064a8d4-b0ae-404d-a918-0246cc5a534d" />
 <img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 29 37 PM" src="https://github.com/user-attachments/assets/a1bfb455-dc90-432c-9803-343be96f6e14" />
 
-2. `dashboard.html` showing UI + JavaScript integration  
+2. `dashboard.html` showing UI + JavaScript integration
+<img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 38 33 PM" src="https://github.com/user-attachments/assets/b0dea16a-91dd-4a15-a289-3a812b59b37f" />
+<img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 40 13 PM" src="https://github.com/user-attachments/assets/d574cbef-cd3b-4f34-a15c-29db0493983b" />
+  
 3. `signin.html` showing authentication form logic  
 4. `logs.html` showing React-based rendering
 <img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 33 04 PM" src="https://github.com/user-attachments/assets/2128cb4c-d900-4e08-a5cb-dfa365085a57" />
