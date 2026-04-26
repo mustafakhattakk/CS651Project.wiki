@@ -173,12 +173,20 @@ Frontend displays clear messages such as:
 
 ## Screenshots
 
-1. Dashboard showing image upload + response  
-2. Logs page showing stored results  
-3. Datastore Studio showing saved records  
-4. Code screenshot showing API route (`/api/analyze`)  
-5. Authentication flow (sign-in page or code)  
+1. Dashboard showing image upload + response
+<img width="1440" height="829" alt="Screenshot 2026-04-26 at 1 13 59 PM" src="https://github.com/user-attachments/assets/6547eca6-c338-4122-a798-112d8b95fff2" />
+  
+2. Logs page showing stored results
+<img width="1440" height="829" alt="Screenshot 2026-04-26 at 2 08 21 PM" src="https://github.com/user-attachments/assets/92043c53-1fe2-4f38-b960-e33b81765e44" />
+  
+3. Datastore Studio showing saved records
+<img width="1440" height="828" alt="Screenshot 2026-04-26 at 2 02 28 PM" src="https://github.com/user-attachments/assets/94198a9c-6214-4e1d-92b6-8b3d68215ebe" />
 
+4. Code screenshot showing API route (`/api/analyze`)
+<img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 29 23 PM" src="https://github.com/user-attachments/assets/f3eb8c19-99f4-4748-8fcf-951dcc9eb782" />
+
+5. Authentication flow (sign-in page or code)  
+<img width="1440" height="818" alt="Screenshot 2026-04-26 at 1 14 48 PM" src="https://github.com/user-attachments/assets/63a1da2c-ec41-408e-88c7-b322f7814082" />
 ---
 
 ## Summary
