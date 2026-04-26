@@ -131,15 +131,31 @@ The database is fully connected to the deployed application and updates in real 
 
 ## Screenshots
 
-1. Datastore main dashboard (Google Cloud Console)  
+1. Datastore main dashboard (Google Cloud Console)
+<img width="1440" height="817" alt="Screenshot 2026-04-26 at 1 53 27 PM" src="https://github.com/user-attachments/assets/2dffbfc5-58c4-468a-a513-2a310f93e1ee" />
+  
 2. Entity list showing:
    - VisionForgeUser  
    - VisionForgeSession  
-   - VisionForgeAnalysisLog  
-3. Example VisionForgeUser record  
-4. Example VisionForgeSession record  
-5. Example VisionForgeAnalysisLog record (very important)  
+   - VisionForgeAnalysisLog
+<img width="1440" height="831" alt="Screenshot 2026-04-26 at 1 54 46 PM" src="https://github.com/user-attachments/assets/ce66c8a3-d3ce-41b4-85b6-a6dcb09039ca" />
+
+  
+3. Example VisionForgeUser record
+<img width="1440" height="816" alt="Screenshot 2026-04-26 at 2 03 16 PM" src="https://github.com/user-attachments/assets/16d0a8bc-5f77-4ef1-aa3d-2fed6f3b4057" />
+
+  
+4. Example VisionForgeSession record
+<img width="1440" height="820" alt="Screenshot 2026-04-26 at 2 03 00 PM" src="https://github.com/user-attachments/assets/632f9e79-1113-4e43-82a3-7dc534f82008" />
+
+  
+5. Example VisionForgeAnalysisLog record
+<img width="1440" height="828" alt="Screenshot 2026-04-26 at 2 02 28 PM" src="https://github.com/user-attachments/assets/4eb309a9-06c0-474a-a767-30982cf98a1e" />
+
+ 
 6. Logs page in the app showing same stored data
+<img width="1440" height="829" alt="Screenshot 2026-04-26 at 2 08 21 PM" src="https://github.com/user-attachments/assets/41de0784-f0d9-47e6-9913-1f92843cb98d" />
+
 
 ---
 
