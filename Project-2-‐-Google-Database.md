@@ -129,9 +129,7 @@ The database is fully connected to the deployed application and updates in real 
 
 ---
 
-## Screenshots (to add)
-
-Add the following screenshots:
+## Screenshots
 
 1. Datastore main dashboard (Google Cloud Console)  
 2. Entity list showing:
