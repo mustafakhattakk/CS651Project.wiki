@@ -136,7 +136,7 @@ The application is deployed using Google App Engine.
 ### Deployment steps:
 1. Backend configured using `app.yaml`  
 2. Environment variable `GEMINI_API_KEY` set securely  
-3. Application deployed using:
+3. Application deployed using: gcloud app deploy
 
 
 ### Live application:
