@@ -139,8 +139,7 @@ The database is fully connected to the deployed application and updates in real 
 3. Example VisionForgeUser record  
 4. Example VisionForgeSession record  
 5. Example VisionForgeAnalysisLog record (very important)  
-6. Logs page in the app showing same stored data  
-7. (Optional) App Engine logs showing `/api/logs` or `/api/analyze`  
+6. Logs page in the app showing same stored data
 
 ---
 
