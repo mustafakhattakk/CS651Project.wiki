@@ -1,5 +1,3 @@
-# Project 2 – Demonstration
-
 ## Overview
 This page demonstrates the complete workflow of VisionForge AI, from user authentication to generating accessibility-focused AI responses and storing interaction logs.
 
