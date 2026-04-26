@@ -135,6 +135,50 @@ The application is deployed using Google App Engine.
 The application is accessible online and fully functional.
 
 ---
+## Major Code Files
+
+### index.html
+This is the main landing page of the application. It introduces VisionForge AI, explains the purpose of the system, and provides navigation to other sections of the website.
+
+### about.html
+This page explains the motivation behind the project, focusing on accessibility and how the system is designed to help visually impaired users.
+
+### contact.html
+Provides contact details and basic information about the project. It also demonstrates additional UI design and layout consistency.
+
+### signin.html
+Handles user authentication, including account creation and login. It communicates with backend authentication routes and stores session information locally.
+
+### dashboard.html
+This is the core of the application. Users can upload or capture images, ask questions (text or voice), and receive AI-generated accessibility descriptions. It also handles audio playback and interaction with the backend API.
+
+### logs.html
+Displays previously saved interactions. It retrieves data from the backend and shows user-specific logs, including queries, descriptions, and timestamps.
+
+### server.js
+This is the main backend file. It handles routing, authentication, image processing, Gemini API calls, and database interactions.
+
+### app.yaml
+Configuration file used for deploying the application to Google App Engine. It defines runtime settings and environment variables.
+
+---
+
+## Version Control and Development Process
+
+The project was developed incrementally using Git and GitHub. Multiple commits were made throughout development to track progress and changes over time.
+
+The commit history reflects the evolution of the project, including:
+
+- Initial static website (Project 1)
+- Dashboard and UI improvements
+- Backend setup and API routes
+- Gemini AI integration
+- Authentication system implementation
+- Final deployment and bug fixes
+
+These commits demonstrate a structured development approach and continuous improvement of the system.
+
+(Add 4–5 screenshots of commit history here showing progression)
 
 ## Key Challenges and Solutions
 
