@@ -111,7 +111,11 @@ The structure makes it easy for another developer to understand and extend the p
 <img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 38 33 PM" src="https://github.com/user-attachments/assets/b0dea16a-91dd-4a15-a289-3a812b59b37f" />
 <img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 40 13 PM" src="https://github.com/user-attachments/assets/d574cbef-cd3b-4f34-a15c-29db0493983b" />
   
-3. `signin.html` showing authentication form logic  
+3. `signin.html` showing authentication form logic
+<img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 44 28 PM" src="https://github.com/user-attachments/assets/b8f752d8-fb70-418e-a3d4-a999a43a158a" />
+<img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 44 37 PM" src="https://github.com/user-attachments/assets/437e9adb-199c-4175-a4f6-d72375f145e6" />
+<img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 46 45 PM" src="https://github.com/user-attachments/assets/32839f44-48b9-471f-a51c-c0cd6c42f401" />
+  
 4. `logs.html` showing React-based rendering
 <img width="1440" height="900" alt="Screenshot 2026-04-26 at 2 33 04 PM" src="https://github.com/user-attachments/assets/2128cb4c-d900-4e08-a5cb-dfa365085a57" />
 
