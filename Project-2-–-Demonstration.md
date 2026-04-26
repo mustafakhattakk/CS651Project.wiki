@@ -11,8 +11,6 @@ The screenshots below highlight the key stages of the system in action.
 
 The user can create an account or sign in.  
 This allows the system to store personalized interaction history.
-
-(Add screenshot: Sign-in / Create Account page)
 <img width="1440" height="818" alt="Screenshot 2026-04-26 at 1 14 48 PM" src="https://github.com/user-attachments/assets/265646be-8b76-407d-b537-5830fc1819d0" />
 
 ---
