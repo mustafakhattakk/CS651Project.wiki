@@ -197,6 +197,11 @@ These commits demonstrate a structured development approach and continuous impro
 - Solution: Implemented session tokens and validation routes  
 
 ---
+Due to API access constraints, direct integration with a social network was simulated through user image upload. This approach allowed the system to maintain flexibility while still demonstrating the intended image processing workflow.
+
+For analytics, while full Google Analytics integration was not implemented, application-level analytics are captured through Google Cloud Logging and Datastore logs. These provide insight into API usage, user interactions, and system behavior.
+
+Additionally, instead of using the traditional Google Vision API, the system utilizes Google Gemini’s multimodal capabilities to perform advanced image understanding and generate structured accessibility-focused responses.
 
 ## Conclusion
 
